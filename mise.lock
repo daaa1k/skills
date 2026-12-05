@@ -47,47 +47,47 @@ url = "https://github.com/microsoft/apm/releases/download/v0.38.1/apm-windows-x8
 url_api = "https://api.github.com/repos/microsoft/apm/releases/assets/782265392"
 
 [[tools."github:microsoft/waza"]]
-version = "0.42.0"
+version = "0.42.1"
 backend = "github:microsoft/waza"
 
 [tools."github:microsoft/waza"."platforms.linux-arm64"]
-checksum = "sha256:c799144b16d1dbebb3cd065501a320517a229bf90f23a92cde19633448666647"
-url = "https://github.com/microsoft/waza/releases/download/v0.42.0/waza-linux-arm64"
-url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/777879828"
+checksum = "sha256:abff255160f248ebcbf06c8f4f0823bf749466b953a568bf8d070976118bd380"
+url = "https://github.com/microsoft/waza/releases/download/v0.42.1/waza-linux-arm64"
+url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/810836376"
 provenance = "github-attestations"
 
 [tools."github:microsoft/waza"."platforms.linux-arm64-musl"]
-checksum = "sha256:c799144b16d1dbebb3cd065501a320517a229bf90f23a92cde19633448666647"
-url = "https://github.com/microsoft/waza/releases/download/v0.42.0/waza-linux-arm64"
-url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/777879828"
+checksum = "sha256:abff255160f248ebcbf06c8f4f0823bf749466b953a568bf8d070976118bd380"
+url = "https://github.com/microsoft/waza/releases/download/v0.42.1/waza-linux-arm64"
+url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/810836376"
 provenance = "github-attestations"
 
 [tools."github:microsoft/waza"."platforms.linux-x64"]
-checksum = "sha256:9865ce51080d005e34db343bda2d63280de864a30f9a95d6c986bf026935b40f"
-url = "https://github.com/microsoft/waza/releases/download/v0.42.0/waza-linux-amd64"
-url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/777879788"
+checksum = "sha256:c81a56a81694687a90c92e8d4f1f3418109bf07dd1ddb9e796a0b8988d18ac68"
+url = "https://github.com/microsoft/waza/releases/download/v0.42.1/waza-linux-amd64"
+url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/810836333"
 provenance = "github-attestations"
 
 [tools."github:microsoft/waza"."platforms.linux-x64-musl"]
-checksum = "sha256:9865ce51080d005e34db343bda2d63280de864a30f9a95d6c986bf026935b40f"
-url = "https://github.com/microsoft/waza/releases/download/v0.42.0/waza-linux-amd64"
-url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/777879788"
+checksum = "sha256:c81a56a81694687a90c92e8d4f1f3418109bf07dd1ddb9e796a0b8988d18ac68"
+url = "https://github.com/microsoft/waza/releases/download/v0.42.1/waza-linux-amd64"
+url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/810836333"
 provenance = "github-attestations"
 
 [tools."github:microsoft/waza"."platforms.macos-arm64"]
-checksum = "sha256:4bf97aff186753b945ac16f7101ae22be791e5b4cd040dad69a3b88211c1cfe9"
-url = "https://github.com/microsoft/waza/releases/download/v0.42.0/waza-darwin-arm64"
-url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/777879739"
+checksum = "sha256:deb15ed4fe1098369966d9eacc9180317d8180d783fdd1ef019601ddb7d50701"
+url = "https://github.com/microsoft/waza/releases/download/v0.42.1/waza-darwin-arm64"
+url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/810836296"
 provenance = "github-attestations"
 
 [tools."github:microsoft/waza"."platforms.macos-x64"]
-checksum = "sha256:716d6653b4d62c69cc7f5a4b272a381cd6ec7476a56fafde8dfad6d74592e66a"
-url = "https://github.com/microsoft/waza/releases/download/v0.42.0/waza-darwin-amd64"
-url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/777879706"
+checksum = "sha256:dbb4a931ec985cf680cf9a7d64793f6d6453b59dcaf30961c59ff7b7853eb78d"
+url = "https://github.com/microsoft/waza/releases/download/v0.42.1/waza-darwin-amd64"
+url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/810836279"
 provenance = "github-attestations"
 
 [tools."github:microsoft/waza"."platforms.windows-x64"]
-checksum = "sha256:33bba90738e82fd7bfdc707ee8cfbf1f078b861c4d9488f8e972a6f4de4d9844"
-url = "https://github.com/microsoft/waza/releases/download/v0.42.0/waza-windows-amd64.exe"
-url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/777879975"
+checksum = "sha256:16ee5b75ef103d7d1d03ad713bf75d165b04ebbbe435139510d35d76f22bdaf2"
+url = "https://github.com/microsoft/waza/releases/download/v0.42.1/waza-windows-amd64.exe"
+url_api = "https://api.github.com/repos/microsoft/waza/releases/assets/810836490"
 provenance = "github-attestations"
